@@ -1,6 +1,6 @@
 {
-  "name": "google-spreadsheet-node",
-  "version": "5.0.2",
+  "name": "jdtkgoogle",
+  "version": "1.0.0",
   "description": "Google Sheets API -- simple interface to read/write data and manage sheets",
   "keywords": [
     "google spreadsheets",
