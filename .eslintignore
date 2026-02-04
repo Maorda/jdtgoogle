@@ -1,0 +1,6 @@
+.eslintrc.cjs
+tsup.config.ts
+vitest.config.ts
+dist
+examples
+ignore

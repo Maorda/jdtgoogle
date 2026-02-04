@@ -1,9 +1,22 @@
 {
   "compilerOptions": {
-    "target": "es5",
-    "module": "commonjs",
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
     "sourceMap": true,
     "outDir": "dist",
-    "esModuleInterop": true
-  }
+    "declaration": true,
+    "strict": true,
+    "noEmitOnError": true,
+    "lib": [
+      "esnext"
+    ],
+    "esModuleInterop": true,
+    "resolveJsonModule": true
+  },
+  "include": [
+    "src/**/*.ts",
+    "examples/**/*.ts",
+    "env.d.ts"
+  ]
 }
